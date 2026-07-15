@@ -10,8 +10,8 @@ These files support the study:
 > *A chemometric method to quickly and efficiently guarantee the authenticity
 > of commercialized cigarettes.*
 
-Add the article DOI and full bibliographic reference here after checking the
-final published citation.
+<img width="758" height="525" alt="image" src="https://github.com/user-attachments/assets/53e9cb3a-e232-4716-b9ba-8a21e953f056" />
+
 
 ## Repository contents
 
