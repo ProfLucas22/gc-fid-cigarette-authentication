@@ -7,10 +7,10 @@ chemometric classification of commercial cigarettes marketed in Brazil.
 
 These files support the study:
 
-> *A chemometric method to quickly and efficiently guarantee the authenticity
-> of commercialized cigarettes.*
+"A chemometric method to quickly and efficiently guarantee the authenticity
+of commercialized cigarettes in Brazil"
 
-<img width="758" height="525" alt="image" src="https://github.com/user-attachments/assets/53e9cb3a-e232-4716-b9ba-8a21e953f056" />
+ DOI: https://doi.org/10.21577/0103-5053.20250175
 
 
 ## Repository contents
