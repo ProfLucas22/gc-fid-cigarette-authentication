@@ -1,0 +1,22 @@
+{
+  "creators": [
+    {
+      "name": "Rodrigues, Lucas Soares"
+    }
+  ],
+  "title": "GC-FID chromatographic data and R code for chemometric authentication of commercial cigarettes in Brazil",
+  "version": "1.0.0",
+  "access_right": "open",
+  "keywords": [
+    "gas chromatography",
+    "flame ionization detection",
+    "chemometrics",
+    "cigarettes",
+    "forensic chemistry",
+    "linear discriminant analysis",
+    "GCalignR"
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "language": "eng"
+}

@@ -1,0 +1,10 @@
+# Licensing
+
+This repository uses a dual-license approach:
+
+1. R source code (`*.R`) is licensed under the MIT License. See `LICENSE-CODE`.
+2. Research data, derived tabular files, Markdown documentation, and the
+   chromatogram compilation are licensed under the Creative Commons
+   Attribution 4.0 International License. See `LICENSE-DATA`.
+
+When reusing the materials, cite the Zenodo version and associated article.

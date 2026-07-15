@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the archived Zenodo release and the associated article."
+title: "GC-FID chromatographic data and R code for chemometric authentication of commercial cigarettes in Brazil"
+version: 1.0.0
+date-released: 2026-07-15
+type: software
+license: CC-BY-4.0
+abstract: >-
+  R code, GC-FID peak-list data, sample metadata, and chromatogram documentation
+  supporting chemometric classification of commercial cigarettes marketed in Brazil.
+authors:
+  - given-names: Lucas Soares
+    family-names: Rodrigues
+keywords:
+  - gas chromatography
+  - flame ionization detection
+  - chemometrics
+  - cigarettes
+  - forensic chemistry
+  - linear discriminant analysis
+  - GCalignR

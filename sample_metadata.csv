@@ -1,0 +1,95 @@
+sample_id,prefix,class_en,class_pt,brand_code,replicate,record_type
+PGY_1_1,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,1,1,sample
+PGY_1_2,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,1,2,sample
+PGY_1_3,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,1,3,sample
+PGY_2_1,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,2,1,sample
+PGY_2_2,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,2,2,sample
+PGY_2_3,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,2,3,sample
+PGY_3_1,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,3,1,sample
+PGY_3_2,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,3,2,sample
+PGY_3_3,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,3,3,sample
+BRA_11_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,11,1,sample
+BRA_11_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,11,2,sample
+BRA_11_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,11,3,sample
+BRA_3_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,3,1,sample
+BRA_3_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,3,2,sample
+BRA_3_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,3,3,sample
+BRA_9_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,9,1,sample
+BRA_9_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,9,2,sample
+BRA_9_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,9,3,sample
+BRA_2_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,2,1,sample
+BRA_2_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,2,2,sample
+BRA_2_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,2,3,sample
+BRA_7_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,7,2,sample
+BRA_7_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,7,3,sample
+BRA_1_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,1,1,sample
+BRA_1_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,1,2,sample
+BRA_1_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,1,3,sample
+PGY_7_1,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,7,1,sample
+PGY_7_2,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,7,2,sample
+PGY_7_3,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,7,3,sample
+BRA_4_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,4,1,sample
+BRA_4_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,4,2,sample
+BRA_4_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,4,3,sample
+BRA_10_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,10,1,sample
+BRA_10_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,10,2,sample
+BRA_10_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,10,3,sample
+BRANCO,BRANCO,Analytical blank,Branco analítico,,,blank
+PGY_4_1,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,4,1,sample
+PGY_4_2,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,4,2,sample
+PGY_4_3,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,4,3,sample
+PGY_5_1,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,5,1,sample
+PGY_5_2,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,5,2,sample
+PGY_5_3,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,5,3,sample
+BRA_6_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,6,1,sample
+BRA_6_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,6,2,sample
+BRA_6_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,6,3,sample
+BRA_5_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,5,1,sample
+BRA_5_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,5,2,sample
+BRA_5_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,5,3,sample
+BRA_8_1,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,8,1,sample
+BRA_8_2,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,8,2,sample
+BRA_8_3,BRA,Multinational commercial cigarettes,Cigarros de empresas multinacionais,8,3,sample
+PGY_6_1,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,6,1,sample
+PGY_6_2,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,6,2,sample
+PGY_6_3,PGY,Paraguayan smuggled cigarettes,Cigarros paraguaios contrabandeados,6,3,sample
+FALS_1_1,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,1,1,sample
+FALS_1_2,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,1,2,sample
+FALS_1_3,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,1,3,sample
+ILEG_3_1,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,3,1,sample
+ILEG_3_2,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,3,2,sample
+ILEG_3_3,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,3,3,sample
+ILEG_1_1,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,1,1,sample
+ILEG_1_2,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,1,2,sample
+ILEG_1_3,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,1,3,sample
+NAC_3_1,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,3,1,sample
+NAC_3_2,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,3,2,sample
+NAC_3_3,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,3,3,sample
+NAC_1_1,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,1,1,sample
+NAC_1_2,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,1,2,sample
+NAC_1_3,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,1,3,sample
+NAC_6_1,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,6,1,sample
+NAC_6_2,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,6,2,sample
+NAC_6_3,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,6,3,sample
+NAC_2_1,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,2,1,sample
+NAC_2_2,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,2,2,sample
+NAC_2_3,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,2,3,sample
+NAC_8_1,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,8,1,sample
+NAC_8_2,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,8,2,sample
+ILEG_2_1,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,2,1,sample
+ILEG_2_2,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,2,2,sample
+ILEG_2_3,ILEG,Cigarettes without valid sanitary registration,Cigarros sem registro sanitário válido,2,3,sample
+NAC_7_1,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,7,1,sample
+NAC_7_2,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,7,2,sample
+NAC_9_1,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,9,1,sample
+NAC_9_2,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,9,2,sample
+NAC_9_3,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,9,3,sample
+FALS_3_1,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,3,1,sample
+FALS_3_2,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,3,2,sample
+FALS_3_3,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,3,3,sample
+FALS_2_1,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,2,1,sample
+FALS_2_2,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,2,2,sample
+FALS_2_3,FALS,Counterfeit Paraguayan cigarettes,Cigarros falsificados de marcas paraguaias,2,3,sample
+NAC_5_1,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,5,1,sample
+NAC_5_2,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,5,2,sample
+NAC_5_3,NAC,Regional cigarettes with restricted circulation,Cigarros regionais de circulação restrita,5,3,sample
